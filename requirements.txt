@@ -1,0 +1,5 @@
+slack-bolt>=1.28.0
+slack-sdk>=3.27.0
+# Optional: enables Claude-powered routing and snapshot parsing.
+# Matchly runs fully without it (deterministic router + keyword parser).
+anthropic>=0.40.0

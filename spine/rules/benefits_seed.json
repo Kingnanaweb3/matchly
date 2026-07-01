@@ -1,0 +1,97 @@
+{
+  "_meta": {
+    "note": "ILLUSTRATIVE SEED DATA. These are not real programs or real thresholds. A deploying org replaces this corpus with current, verified rules for its jurisdiction. In production, the freshness engine refreshes these entries via Real-Time Search before a plan is drafted. Figures here exist only so the demo runs deterministically and never breaks on camera.",
+    "jurisdiction": "DEMO",
+    "last_reviewed": "2026-06-01"
+  },
+  "programs": [
+    {
+      "id": "food-assist",
+      "name": "Household Food Assistance",
+      "category": "food",
+      "summary": "Monthly support toward groceries for low-income households.",
+      "eligibility": {
+        "max_monthly_income_per_person": 1100,
+        "residency_required": true
+      },
+      "documents": ["photo ID", "proof of income (last 2 months)", "proof of address"],
+      "apply_deadline": "rolling",
+      "typical_processing": "2 to 4 weeks",
+      "last_reviewed": "2026-06-01"
+    },
+    {
+      "id": "child-credit",
+      "name": "Family with Children Credit",
+      "category": "family",
+      "summary": "Cash credit for households supporting one or more children.",
+      "eligibility": {
+        "requires_children": true,
+        "max_monthly_income_per_person": 1600,
+        "residency_required": true
+      },
+      "documents": ["photo ID", "child's birth or guardianship record", "proof of income"],
+      "apply_deadline": "rolling",
+      "typical_processing": "3 to 6 weeks",
+      "last_reviewed": "2026-06-01"
+    },
+    {
+      "id": "jobseeker-support",
+      "name": "Jobseeker Income Support",
+      "category": "employment",
+      "summary": "Temporary income support while actively seeking work.",
+      "eligibility": {
+        "employment_status": ["unemployed", "underemployed"],
+        "min_age": 18,
+        "max_monthly_income_per_person": 1400,
+        "residency_required": true
+      },
+      "documents": ["photo ID", "record of recent work or separation", "proof of job search"],
+      "apply_deadline": "rolling",
+      "typical_processing": "1 to 3 weeks",
+      "last_reviewed": "2026-06-01"
+    },
+    {
+      "id": "housing-relief",
+      "name": "Housing Cost Relief",
+      "category": "housing",
+      "summary": "Partial offset of rent or housing costs for cost-burdened households.",
+      "eligibility": {
+        "max_monthly_income_per_person": 1300,
+        "residency_required": true
+      },
+      "documents": ["photo ID", "lease or housing agreement", "proof of income"],
+      "apply_deadline": "2026-09-30",
+      "typical_processing": "4 to 8 weeks",
+      "last_reviewed": "2026-06-01"
+    },
+    {
+      "id": "utility-help",
+      "name": "Utility Bill Assistance",
+      "category": "utilities",
+      "summary": "One-time help with overdue electricity, gas, or water bills.",
+      "eligibility": {
+        "max_monthly_income_per_person": 1500,
+        "residency_required": true
+      },
+      "documents": ["photo ID", "most recent utility bill", "proof of income"],
+      "apply_deadline": "rolling",
+      "typical_processing": "1 to 2 weeks",
+      "last_reviewed": "2026-06-01"
+    },
+    {
+      "id": "senior-support",
+      "name": "Senior Living Support",
+      "category": "aging",
+      "summary": "Supplemental support for residents aged 60 and over.",
+      "eligibility": {
+        "min_age": 60,
+        "max_monthly_income_per_person": 1800,
+        "residency_required": true
+      },
+      "documents": ["photo ID showing age", "proof of income", "proof of address"],
+      "apply_deadline": "rolling",
+      "typical_processing": "2 to 5 weeks",
+      "last_reviewed": "2026-06-01"
+    }
+  ]
+}
